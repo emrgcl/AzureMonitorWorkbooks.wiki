@@ -1,5 +1,4 @@
-# Software Changes
-
+## Features
 - Provides drill down experience via tiles and grids. 
 - Text Search is available for server 
 - Gallery Template is available as json file. 
